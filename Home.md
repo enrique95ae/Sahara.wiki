@@ -38,5 +38,45 @@ Sahara is being developed for anyone looking to buy or sell using an online medi
 
 This product is closed source, but is developed in a way to be readily changed based on user feedback. Currently, this app is developed to run in a mobile environment, and will be expanded to feature a desktop client for Windows systems in the future.
 
+###     2.2 Product Functions
+    User (Customer): One of two possible uses of the application. Customers are users who browse products provided by vendors. They are the default user type and may become vendors if they follow the verification process. They have access to all default customer settings listed below.
+	    Sign Up: users can create an account by entering the required data.
+    Login: users have the option to login into a previously created account.
+Profile: overview and managing of all major profile options, listed below.
+	    Orders: the user can access to multiple information here:
+	    Previous Orders: see information regarding the user’s purchases that have been placed, payed and delivered previously.
+	    Tracking Orders: see information regarding the user’s current purchases. One the order has been confirmed and the delivery label has been created and provided by the carrier. 
+	    Cancelled and Returned Orders: access information regarding cancelled and returned purchases.
+	    Change Password: Allows the user to change their password as necessary. They will also have the option of implementing 2FA for more account security.
+    Billing Information: Allows the customer to set a default billing information for convenience. Allows the customer to hold up to four different billing information slots if they choose to change.
+    Shipping Information: Allows the customer to set a default shipping information for convenience. Allows the customer to hold up to four different shipping information slots if they choose to change.
+    Vendor Settings: This setting is only available to verified vendors. Explained further below. This will be grayed out with information regarding vendor verification.
+    Privacy: the privacy setting allows the user to monitor how the data collected on them is used and whether they can receive any external communication from the app. Notifications about purchases will always be enabled. The user may opt out of having their data included in the analytics provided to the client and vendors. They can select which types of notifications they would like to receive, such as vendor messages, newsletters, deals, and reviews.
+     Reviews: customers will be able to view all reviews they have made previously as well as edit them as needed.
+     Delete Account: the customer will have the option of deleting their account after authenticating themselves using their password (or 2FA). If the customer is also a vendor, they will need to follow additional protocol listed in the vendor section below.
+
+     Search: A general search bar for users to search for product they would like to purchase.
+     Predictive search: search will attempt to predict what product the customer is searching for based on products available for sale.
+     Search History: allows the user to browse their previous searches chronologically.
+
+    Cart: allows the user to have a quick general look of the products that are currently in the cart.
+	Checkout: last step before the order is placed. The user has to select some options before formalizing the order. These options are: billing method, shipping address, shipping method, discount code, intended use of product, order overview and confirmation.
+		
+    Product: overview of a selected product.
+	    View product information: gives a more detailed view of a the product and its specifications.
+	    Recommended products: Other products will be recommended to prospective customers based on products other customers have purchased with the product being viewed, customer location, and tag matches.
+	    Reviews: Every product on the store will have the option to be reviewed by customers who have purchased the product. An average of all reviews for a product will be displayed at the top of the product’s page. All individual reviews will be available to prospective customers below the product information and recommended products.
+
+    User (Vendor): Vendors are the second user type. They must follow the verification process in order to be able to sell products on the application.
+    Profile: A vendor will have access to all other settings listed above for customers. More vendor settings will be available to customers who have fulfilled the requirements necessary to become a verified vendor.
+	    Product Settings: All products sold by a vendor will have a piece of information or setting, unique to the vendor, attached to each product. Vendors will be able to change this information and settings here.
+	    Payment Settings: Vendors will be able to update their settings for payments from sales. This is a separate option from billing information for customers as it deals with payments from sales rather than paying for a product.
+	    Order Settings: Vendors will be able to update common settings regarding orders such as discount options or gift settings.
+	    Shipping Settings: Vendors will be able to update the information provided to customers regarding shipping status, such as estimated dates.
+    Sell: Vendors will have the option to create a new product for sale.
+	    View products on sale: allows the vendor to quickly see a list of all the products they are selling with a summary of the most important information regarding them, price, days on market, stock quantity, sold quantity. They will also be able to edit, hide, show, or remove their existing products.
+	    Sell new product: this will allow the vendor to create a new product they would like to sell. This process needs some required fields to be filled: title, description, price, available shipping methods, tags, quantity.		
+    Analytics: allows the vendors to inspect the details of their sales in depth. This will show a variety of useful data for vendors and the client, such as: age range of average customers, customer gender, purpose of purchase (gift, personal use, educational use, professional use), regions shipped to, search history, recommended, user & vendor profiles, user personal info, sale analytics for app owner and vendors. Customers may opt out of having this information provided to vendors.
+    Customer Support: Vendors will be able to access all customer support requests for their products.
 
  
