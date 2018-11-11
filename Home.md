@@ -37,46 +37,124 @@ This SRS is divided in three chapters. The first one briefly describes the appli
 Sahara is being developed for anyone looking to buy or sell using an online medium. The key difference between this apps and others on the market is the integration and ease of access of data for people looking to sell, and the versatility for customers and vendors alike. This app will provide vendors with analytics derived from their sales, allowing them to more readily expand their areas of influence and ensuring that no business opportunities are missed. Vendors can also utilize their app to create an online presence, allowing them to sell and list goods to customers with ease through the mobile client.
 
 This product is closed source, but is developed in a way to be readily changed based on user feedback. Currently, this app is developed to run in a mobile environment, and will be expanded to feature a desktop client for Windows systems in the future.
-
 ###     2.2 Product Functions
-    User (Customer): One of two possible uses of the application. Customers are users who browse products provided by vendors. They are the default user type and may become vendors if they follow the verification process. They have access to all default customer settings listed below.
-	    Sign Up: users can create an account by entering the required data.
-    Login: users have the option to login into a previously created account.
-Profile: overview and managing of all major profile options, listed below.
-	    Orders: the user can access to multiple information here:
-	    Previous Orders: see information regarding the user’s purchases that have been placed, payed and delivered previously.
-	    Tracking Orders: see information regarding the user’s current purchases. One the order has been confirmed and the delivery label has been created and provided by the carrier. 
-	    Cancelled and Returned Orders: access information regarding cancelled and returned purchases.
-	    Change Password: Allows the user to change their password as necessary. They will also have the option of implementing 2FA for more account security.
-    Billing Information: Allows the customer to set a default billing information for convenience. Allows the customer to hold up to four different billing information slots if they choose to change.
-    Shipping Information: Allows the customer to set a default shipping information for convenience. Allows the customer to hold up to four different shipping information slots if they choose to change.
-    Vendor Settings: This setting is only available to verified vendors. Explained further below. This will be grayed out with information regarding vendor verification.
-    Privacy: the privacy setting allows the user to monitor how the data collected on them is used and whether they can receive any external communication from the app. Notifications about purchases will always be enabled. The user may opt out of having their data included in the analytics provided to the client and vendors. They can select which types of notifications they would like to receive, such as vendor messages, newsletters, deals, and reviews.
-     Reviews: customers will be able to view all reviews they have made previously as well as edit them as needed.
-     Delete Account: the customer will have the option of deleting their account after authenticating themselves using their password (or 2FA). If the customer is also a vendor, they will need to follow additional protocol listed in the vendor section below.
+List with all the functions.
 
-     Search: A general search bar for users to search for product they would like to purchase.
-     Predictive search: search will attempt to predict what product the customer is searching for based on products available for sale.
-     Search History: allows the user to browse their previous searches chronologically.
+###     2.3 User Characteristics
+This application is intended for anyone in possession of a mobile device. The usage of this application does not require any particular educational level. There is a need for a basic technical knowledge and familiarity with the online shopping process. 
 
-    Cart: allows the user to have a quick general look of the products that are currently in the cart.
-	Checkout: last step before the order is placed. The user has to select some options before formalizing the order. These options are: billing method, shipping address, shipping method, discount code, intended use of product, order overview and confirmation.
-		
-    Product: overview of a selected product.
-	    View product information: gives a more detailed view of a the product and its specifications.
-	    Recommended products: Other products will be recommended to prospective customers based on products other customers have purchased with the product being viewed, customer location, and tag matches.
-	    Reviews: Every product on the store will have the option to be reviewed by customers who have purchased the product. An average of all reviews for a product will be displayed at the top of the product’s page. All individual reviews will be available to prospective customers below the product information and recommended products.
+There are two types of users involved in this application: customers and vendors.
 
-    User (Vendor): Vendors are the second user type. They must follow the verification process in order to be able to sell products on the application.
-    Profile: A vendor will have access to all other settings listed above for customers. More vendor settings will be available to customers who have fulfilled the requirements necessary to become a verified vendor.
-	    Product Settings: All products sold by a vendor will have a piece of information or setting, unique to the vendor, attached to each product. Vendors will be able to change this information and settings here.
-	    Payment Settings: Vendors will be able to update their settings for payments from sales. This is a separate option from billing information for customers as it deals with payments from sales rather than paying for a product.
-	    Order Settings: Vendors will be able to update common settings regarding orders such as discount options or gift settings.
-	    Shipping Settings: Vendors will be able to update the information provided to customers regarding shipping status, such as estimated dates.
-    Sell: Vendors will have the option to create a new product for sale.
-	    View products on sale: allows the vendor to quickly see a list of all the products they are selling with a summary of the most important information regarding them, price, days on market, stock quantity, sold quantity. They will also be able to edit, hide, show, or remove their existing products.
-	    Sell new product: this will allow the vendor to create a new product they would like to sell. This process needs some required fields to be filled: title, description, price, available shipping methods, tags, quantity.		
-    Analytics: allows the vendors to inspect the details of their sales in depth. This will show a variety of useful data for vendors and the client, such as: age range of average customers, customer gender, purpose of purchase (gift, personal use, educational use, professional use), regions shipped to, search history, recommended, user & vendor profiles, user personal info, sale analytics for app owner and vendors. Customers may opt out of having this information provided to vendors.
-    Customer Support: Vendors will be able to access all customer support requests for their products.
+Even though the same user account can perform both tasks, it can not happen simultaneously, therefore, the user will be either a customer or a vendor at any given time.
 
- 
+Customers will have access to the part of the interface in which browsing, adding to cart, comparing, checking out and tracking features are accessible.
+
+Vendors, on the other hand, will have access to the posting and managing features.
+
+Both user modes will have access to a profile editing function in which the main profile settings and information can be modified as desired.
+
+###     2.4 Constraints
+The main constraint for this application is internet access. Since the data is stored in a database, the system will be fetching the information from the database over the internet, it is then mandatory for the application to perform its main function to have access to the internet.
+
+Another constraint will be the location of the users and products being purchased and sold. There could possibly be restrictions depending on the shipping carriers. 
+
+The last constraint is the storage space of the device in which the application will be installed, although it is very unlikely for the current devices out in the market to not have sufficient memory space to accommodate this application’s data.  
+###     2.5 Assumptions and Dependencies
+Linked to the constraints, there are a few assumptions about the application.
+
+Firstly, it could be assumed that it will always be used when connected to a fast, estable, and reliable internet source, however it could happen that the network being used is not estable making the application fetch data to slowly or not fetch it at all. 
+
+
+# 3. Specific Requirements
+## 3.1 External Interface Requirements
+
+###     3.1.1 User Interfaces
+The first screen a user will see is the login screen unless they have opted in to saving their login information. 
+
+After the user has created or logged in to their account they will be brought to a new page with the option to choose between customer and vendor. The user will only have access to the vendor option if they are a verified vendor, otherwise they will be provided with information on how to become a vendor. This page will also have the option of skipping this page in the future if the user does not want to become a vendor.
+
+If the user selects the customer option, they will be taken to a new page with access to products being sold on Sahara. The exact design of this page is to be decided however the following are some loose guidelines as to how the page should look:
+The very top of the page will have a horizontal logo for Sahara, to the top left or top right hand side of the screen will be a trigram button (☰) for users to access the general menu.
+Below the logo will be the search bar and cart button
+Some future optional features may be included below the search bar.
+Below optional features will be a random or selected assortment of products based on current trends or the users own search and purchase history. Recommended items will also be in this area.
+The bottom will include helpful resources for users such as FAQ, contact, and other relevant information.
+
+###     3.1.2 Hardware Interfaces
+At a minimum, a user must have access to a smartphone with an internet connection. Specific hardware requirements, such as ram, processor, memory, are to be determined. It is unclear at this time whether or not a server will have an dependencies for a user outside of network capabilities and a minimum data bandwidth. Requirements for personal computers may be included at a later date, however current plans do not consider personal computers in their requirements.
+
+###     3.1.3 Software Interfaces
+The initial design is a cross platform mobile application for both IOS and Android, a user must have a smartphone running either operating system in order to access the application. OS version requirements are to be determined. Early plans include use of a cross platform SDK such as Flutter.io to develop this application for both IOS and Android. It is unclear at this time what dependencies using such an SDK will have for a user. Assumed minimum dependencies at this time are access to the IOS App Store or Google Play in order to download the application. The application will communicate with a server holding product and user information.
+
+###     3.1.4 Communication Interfaces
+Smartphones users use to access the application must be networked in order to communicate with the server to access required information for the application to run.   
+
+## 3.2 System Features
+
+###     3.2.1 System Feature 1: Create Profile
+
+             3.2.1.1 Introduction
+This feature allows users to create a unique profile that will handle their data within the application. This allows customers to compile lists of what they would like to purchase, allows potential vendors to verify themselves to sell through the app, and collects information for the user that is relevant to their interests.
+
+             3.2.1.2 Stimulus/Response Sequence
+The user will enter their desired login username, password, and email address. Upon submissions, this data will be sent to the server and stored in a hash table. This information will be held on the server, and readily accessible upon the user’s future logins.
+
+             3.2.1.3 Associated Function Requirements
+To allow this function, there must be a connection made between the user’s application and the server. Within the server, there must also be sufficient security (hashing/encryption) to protect user data, as well as sufficient storage to be able to hold the data of 1000+ users.
+
+###     3.2.2 System Feature 2: Create Product for Sale
+
+             3.2.2.1 Introduction
+This function will allow a vendor to post an product that they want to sell. This can only be done through the “vendor” side of the app, and all products sold by a vendor are expected to be delivered within the specified time to maintain “verified” status.
+
+             3.2.2.2 Stimulus/Response Sequence
+The vendor will enter the title of the post, the description of the product, a minimum of one picture of the product being sold, the price per unit, the number of products of the same kind available for selling and up to ten descriptive tags. Upon submissions, this data will be sent to the server. The information will be held in the server and updated when major changes to the existence of the products occur (E.g. update the number of available products after one has been sold, update the price if changed by vendor.)
+
+             3.2.2.3 Associated Function Requirements
+To allow this function there are two previous requirements: being in the vending side of the application and being a verified vendor. 
+
+###     3.2.3 System Feature 3: Purchase Product
+
+             3.2.3.1 Introduction
+This function allows the user to buy a product. This can be done by both vendors and customers. 
+
+             3.2.3.2 Stimulus/Response Sequence
+The user will look for a product using any of the available browsing methods. Once a product has been found it is required to set a quantity and select one from all the possible buying options (if any). Then the product has to be added to the cart. The next step is setting a billing and shipping information is there is no one by default. The user will then select a delivery option and review a summary page before the finalization of the purchase. 
+
+             3.2.3.3 Associated Function Requirements
+In order to purchase a product there are some requirements: having and being logged into an user account. Having a valid billing information as well as a shipping information. 
+
+###     3.2.4 System Feature 4: Package Tracking
+
+             3.2.4.1 Introduction
+This feature will use the distributor’s API to track a customer’s package. It can be used by both customers and vendors.
+
+             3.2.4.2 Stimulus/Response Sequence
+The user will be able to choose a tab or button that will display their current deliveries. On the customer side, this would show active orders while on the vendor side, this will show products being sent. The status of these deliveries will be displayed upon selecting an product.
+
+             3.2.4.3 Associated Function Requirements
+This function will depend almost entirely on the API of the chosen delivery medium (e.g. UPS). The products that a user can see will be held on the server and accessible through the application. This data will be private to each user, and stored in a seperate database than the user’s login credentials and information.
+
+###     3.2.5 System Feature 5: View Analytics
+
+             3.2.5.1 Introduction
+This feature will present the user with a variety of raw and interpreted data based on information from sales and customers.
+
+             3.2.5.2 Stimulus/Response Sequence
+The user will be able to adjust and select certain periods of time or other factors of data in order to better specify and identify the part of the market they are interested in.
+
+             3.2.5.3 Associated Function Requirements
+Data provided to users must be formatted and interpreted in useful forms and mediums. Depending on the type of data being presented or analyzed will determine such formats and interpretation. For example, types of products bought may be displayed in the form of a pie chart. Amounts of products bought may be shown in a bar or line graph. Furthermore, these formats and interpretation will be subject to user feedback in order to better inform vendors.
+
+## 3.3 Performance Requirements
+The performance requirements for the user side will be minimal since the application itself will be extremely light. Users will require <1gb of storage for the app itself and <512mb of memory. On initial testing and launch, the application will support the data for 10 users and will be quickly expanded to support 1000 after testing proves it capable of doing so. The application will store primarily text-based data, making it incredibly light on storage. This data will be a combination of user’s login data, transaction histories, and information about all transactions make through the app (e.g. purchase locations and preferences).
+
+## 3.4 Design Constraints
+This application will be light, and will therefore be limited primarily by the “screen real-estate”. This means that users will only be able to access one portion of the application at a time (e.g. shopping, selling, viewing data), limiting multitasking. However, this is a non-issue since these activities are mutually exclusive and there is minimal benefit to viewing multiple aspects at once. 
+
+## 3.5 Software System Attributes
+Availability - Sahara will be easily accessible to anybody with an internet connection for both the initial download and for general use. 
+Security - Sahara will utilize server-side authentication for the protection of user accounts. The stored data will also be encrypted, meaning outside parties will still be unable to access user data in the event of a breach.
+Scalability - Sahara is developed as a mobile application initially, with plans to bring it to general computers in a future patch.
+Maintainability - Since Sahara is a lightweight application and simple in design, little work is required to keep it “up to date”. This is further bolstered by our use of the “agile” model, meaning the application is designed with changeability in mind.
+
