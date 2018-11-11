@@ -1,4 +1,1 @@
-# Software Requirements Specification
-### for
-# Sahara 
-### Mobile Shopping Application
+# Software Requirements Specification ## for #Sahara
